@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Guruprakash V K | AI & ML Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Background Ambient Blobs -->
+  <div class="bg-blob blob-1"></div>
+  <div class="bg-blob blob-2"></div>
+  <div class="bg-blob blob-3"></div>
+
+  <!-- Top Progress & Nav Indicator -->
+  <header class="top-bar">
+    <div class="brand">Portfolio<span></span></div>
+    <nav class="nav-pills" id="navPills">
+      <button class="pill active" data-index="0">Intro</button>
+      <button class="pill" data-index="1">Skills</button>
+      <button class="pill" data-index="2">Projects</button>
+      <button class="pill" data-index="3">Journey</button>
+      <button class="pill" data-index="4">Connect</button>
+    </nav>
+    <div class="page-counter"><span id="currentPage">1</span> / 5</div>
+  </header>
+
+  <!-- Swiping Container -->
+  <main class="swipe-wrapper" id="swipeWrapper">
+
+    <!-- SLIDE 1: INTRO -->
+    <section class="slide active" data-title="Intro">
+      <div class="slide-inner hero-card">
+        <div class="status-badge">
+          <span class="pulse-dot"></span> Open to AI/ML roles & cool collabs
+        </div>
+        <h1 class="hero-title">Hey, I'm <span class="gradient-text">Guruprakash V K</span> 👋</h1>
+        <p class="hero-subtitle">AI & ML Engineer • B.Tech AI & Data Science '27</p>
+        <p class="hero-bio">
+          I build smart stuff that actually works—from fine-tuning Transformer language models (like DistilBERT) and real-time computer vision pipelines (YOLOv8, OpenCV) to Python desktop apps with Tkinter. Based in Vellakovil, Tamil Nadu.
+        </p>
+
+        <div class="quick-stats">
+          <div class="stat-box">
+            <span class="stat-num">99.98%</span>
+            <span class="stat-label">DistilBERT Test Acc</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">10+</span>
+            <span class="stat-label">Projects Built</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">55k</span>
+            <span class="stat-label">NLP Samples Trained</span>
+          </div>
+        </div>
+
+        <div class="swipe-hint">
+          <span>Swipe left or up to explore</span>
+          <span class="arrow-bounce">→</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: SKILLS -->
+    <section class="slide" data-title="Skills">
+      <div class="slide-inner">
+        <div class="section-tag">01 / Toolkit</div>
+        <h2 class="slide-heading">Things I work with</h2>
+        <p class="slide-sub">My day-to-day stack for training models, shipping software, and tinkering with systems.</p>
+
+        <div class="skills-grid">
+          <div class="skill-card accent-purple">
+            <h3>🧠 AI, ML & NLP</h3>
+            <div class="tag-list">
+              <span>DistilBERT</span>
+              <span>Transformers</span>
+              <span>PyTorch</span>
+              <span>YOLOv8</span>
+              <span>OpenCV</span>
+              <span>Edge AI</span>
+              <span>Model Evaluation</span>
+              <span>Confusion Matrix</span>
+            </div>
+          </div>
+
+          <div class="skill-card accent-cyan">
+            <h3>💻 Languages</h3>
+            <div class="tag-list">
+              <span>Python</span>
+              <span>C</span>
+              <span>C++</span>
+              <span>Bash</span>
+            </div>
+          </div>
+
+          <div class="skill-card accent-amber">
+            <h3>🖥️ App & GUI Dev</h3>
+            <div class="tag-list">
+              <span>Tkinter</span>
+              <span>Desktop Apps</span>
+              <span>Event-Driven UI</span>
+            </div>
+          </div>
+
+          <div class="skill-card accent-emerald">
+            <h3>🛠️ Tools & Systems</h3>
+            <div class="tag-list">
+              <span>Git & GitHub</span>
+              <span>Linux</span>
+              <span>Raspberry Pi OS</span>
+              <span>VS Code</span>
+              <span>Gradle</span>
+              <span>Keycloak (IAM/SSO)</span>
+              <span>TCP/IP & SSH</span>
+              <span>System Testing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: PROJECTS -->
+    <section class="slide" data-title="Projects">
+      <div class="slide-inner">
+        <div class="section-tag">02 / Featured Work</div>
+        <h2 class="slide-heading">What I've been building</h2>
+        <p class="slide-sub">Tap any project card for a quick breakdown & GitHub link.</p>
+
+        <div class="projects-grid">
+          <!-- Featured NLP Project -->
+          <article class="project-card featured" tabindex="0" role="button" aria-label="View details for Multi-Class Emotion Classification"
+            data-badge="NLP / LLM"
+            data-title="Multi-Class Emotion Classification (DistilBERT)"
+            data-desc="Fine-tuned distilbert-base-uncased for 11-class emotion classification (angry, anxious, confused, disgusted, excited, fearful, frustrated, happy, neutral, sad, surprised) on a balanced 55,000-sample dataset (44k train, 5.5k val, 5.5k test). Achieved 99.98% accuracy, precision, recall, and F1-score with only 1 misclassification on the test set (happy predicted as excited)."
+            data-tags="DistilBERT,Transformers,PyTorch,Batch: 16,LR: 2e-5,Max Len: 128,5 Epochs"
+            data-github="https://github.com/MrGuru-VK">
+            <div class="proj-badge">NLP / LLM</div>
+            <h3>Multi-Class Emotion Classification (DistilBERT)</h3>
+            <p>
+              Fine-tuned <code>distilbert-base-uncased</code> across <strong>11 emotions</strong> using a balanced <strong>55,000-sample</strong> dataset. Hit <strong>99.98% test accuracy & F1</strong>!
+            </p>
+            <div class="proj-footer">
+              <div class="proj-meta">
+                <span>Batch: 16</span>
+                <span>LR: 2e-5</span>
+                <span>5 Epochs</span>
+              </div>
+              <span class="tap-hint">Tap for details →</span>
+            </div>
+          </article>
+
+          <article class="project-card" tabindex="0" role="button" aria-label="View details for Python GUI App with Tkinter"
+            data-badge="Desktop App"
+            data-title="Python GUI App with Tkinter"
+            data-desc="My first end-to-end native desktop application built with Python's Tkinter GUI framework. Designed clean, event-driven user interfaces, interactive widgets, and functional workflows for a smooth desktop experience."
+            data-tags="Python,Tkinter,Event-Driven UI,Desktop App"
+            data-github="https://github.com/MrGuru-VK">
+            <div class="proj-badge badge-teal">Desktop App</div>
+            <h3>Python GUI App with Tkinter</h3>
+            <p>
+              My first end-to-end native desktop application with clean, event-driven interfaces and interactive workflows.
+            </p>
+            <span class="tap-hint">Tap for details →</span>
+          </article>
+
+          <article class="project-card" tabindex="0" role="button" aria-label="View details for Wildlife Detection and Anti-Poaching AI"
+            data-badge="Computer Vision"
+            data-title="Wildlife Detection & Anti-Poaching AI"
+            data-desc="Implemented a real-time YOLOv8 object detection pipeline using TensorFlow and OpenCV for automated wildlife monitoring and anomaly alerts, optimized for deployment validation and troubleshooting on constrained compute hardware."
+            data-tags="YOLOv8,TensorFlow,OpenCV,Edge AI"
+            data-github="https://github.com/MrGuru-VK">
+            <div class="proj-badge badge-orange">Computer Vision</div>
+            <h3>Wildlife Detection & Anti-Poaching AI</h3>
+            <p>
+              Real-time YOLOv8 object detection pipeline using TensorFlow & OpenCV for automated wildlife monitoring.
+            </p>
+            <span class="tap-hint">Tap for details →</span>
+          </article>
+
+          <article class="project-card" tabindex="0" role="button" aria-label="View details for Theft Detection and Alert System"
+            data-badge="Hackathon"
+            data-title="Theft Detection & Alert System"
+            data-desc="Built a camera-based surveillance software pipeline combining networking and computer vision for real-time intrusion detection, automated alerts, and remote monitoring."
+            data-tags="Computer Vision,Networking,OpenCV,Automation"
+            data-github="https://github.com/MrGuru-VK">
+            <div class="proj-badge badge-pink">Hackathon</div>
+            <h3>Theft Detection & Alert System</h3>
+            <p>
+              Camera-based surveillance software combining networking and computer vision for real-time intrusion alerts.
+            </p>
+            <span class="tap-hint">Tap for details →</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: EXPERIENCE, EDUCATION & CERTS -->
+    <section class="slide" data-title="Journey">
+      <div class="slide-inner">
+        <div class="section-tag">03 / Experience & Roots</div>
+        <h2 class="slide-heading">My journey so far</h2>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="t-dot"></div>
+            <div class="t-card">
+              <div class="t-header">
+                <h3>IAM (Keycloak) Intern</h3>
+                <span class="t-date">Nov 2025 – Feb 2026</span>
+              </div>
+              <div class="t-org">Infotact Solutions Private Limited</div>
+              <ul>
+                <li>Built Identity & Access Management workflows with Keycloak & Java SSO integration.</li>
+                <li>Configured user roles, auth policies, and deployed dev setups on Gradle & Linux.</li>
+                <li>Handled testing, troubleshooting, deployment validation & docs with enterprise devs.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="t-dot edu-dot"></div>
+            <div class="t-card">
+              <div class="t-header">
+                <h3>B.Tech in AI & Data Science</h3>
+                <span class="t-date">Graduating May 2027</span>
+              </div>
+              <div class="t-org">Erode Sengunthar Engineering College</div>
+              <p class="t-note">Focused on ML, NLP, Computer Vision, and building 10+ hands-on AI & automation projects across national hackathons.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="certs-row">
+          <div class="cert-pill">🏆 <strong>IoT (Elite)</strong> — NPTEL, IIT Kharagpur (2025)</div>
+          <div class="cert-pill">🤖 <strong>EC Robotics Level 5 (Grade A+)</strong> — ECIL (2020)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: CONNECT -->
+    <section class="slide" data-title="Connect">
+      <div class="slide-inner connect-card">
+        <div class="section-tag">04 / Say Hi</div>
+        <h2 class="slide-heading">Let's build something cool together!</h2>
+        <p class="connect-bio">
+          Whether it's an AI/ML internship, a hackathon team-up, or just geeking out over transformers and computer vision—my inbox is always open.
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:developerguru03@gmail.com" class="c-btn primary">
+            <span>✉️</span> developerguru03@gmail.com
+          </a>
+          <a href="tel:+919095064152" class="c-btn">
+            <span>📱</span> +91 90950 64152
+          </a>
+          <a href="https://github.com/MrGuru-VK" target="_blank" rel="noopener" class="c-btn">
+            <span>🐙</span> github.com/MrGuru-VK
+          </a>
+          <a href="https://linkedin.com/in/guru-prakash-7853a4390" target="_blank" rel="noopener" class="c-btn">
+            <span>💼</span> LinkedIn Profile
+          </a>
+        </div>
+
+        <p class="location-note">📍 Vellakovil, Tamil Nadu, India</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Project Details Modal -->
+  <div class="modal-overlay" id="projectModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close project details">✕</button>
+      <div class="proj-badge" id="modalBadge">Project</div>
+      <h3 id="modalTitle">Project Title</h3>
+      <p id="modalDesc" class="modal-desc"></p>
+      <div class="tag-list modal-tags" id="modalTags"></div>
+      <div class="modal-actions">
+        <a id="modalGithub" href="https://github.com/MrGuru-VK" target="_blank" rel="noopener" class="c-btn primary">
+          <span>🐙</span> More Info on GitHub
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Bottom Controls -->
+  <div class="controls">
+    <button class="ctrl-btn" id="prevBtn" aria-label="Previous page">←</button>
+    <div class="dots" id="dotsContainer">
+      <span class="dot active" data-index="0"></span>
+      <span class="dot" data-index="1"></span>
+      <span class="dot" data-index="2"></span>
+      <span class="dot" data-index="3"></span>
+      <span class="dot" data-index="4"></span>
+    </div>
+    <button class="ctrl-btn" id="nextBtn" aria-label="Next page">→</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
